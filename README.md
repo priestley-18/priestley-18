@@ -57,7 +57,7 @@ Eager to contribute to <strong>real-world projects</strong>, learn under mentors
 <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/> CSS3</code> &nbsp;
 <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/> React</code> &nbsp;
 <code><img src="https://reactnative.dev/img/header_logo.svg" width="40"/> React Native</code> &nbsp;
-<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="40"/> Vue.js</code> &nbsp;
+
 <code><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40"/> Tailwind</code> &nbsp;
 <code><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/> Figma</code>
 
