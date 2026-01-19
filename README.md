@@ -64,8 +64,7 @@ Eager to contribute to <strong>real-world projects</strong>, learn under mentors
 <br/><br/>
 
 <!-- Backend -->
-<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/> Node.js</code> &nbsp;
-<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" width="40"/> NestJS</code> &nbsp;
+
 <code><img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40"/> Django</code> &nbsp;
 <code><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="40"/> Spring Boot</code>
 
